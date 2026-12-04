@@ -6,8 +6,21 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(06)   checkout master
+(07)   branch Herramientas, checkout Herramientas
+(08)   touch + edit
+(09)   add + commit
+
 (10)   edit 
 (11)   stash + checkout master
 (12)   push -u origin DatosPersonales
 (13)   merge DatosPersonales, merge Herramientas	    Ambas serían fast-forward: master no tiene commits nuevos desde que se crearon las dos ramas
 (14)   add + commit
+
+(15)   checkout Herramientas
+(16)   stash pop + add + commit
+
+(17)   checkout master
+(18)   merge Herramientas           Fusión recursiva, conflicto en bitácora.txt, se ordenan los pasos, y se hace add + commit
+
+
