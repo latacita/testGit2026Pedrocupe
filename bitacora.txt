@@ -10,3 +10,6 @@
 (07)   branch Herramientas, checkout Herramientas
 (08)   touch + edit
 (09)   add + commit
+
+(15)   checkout Herramientas
+(16)   stash pop + add + commit
