@@ -6,3 +6,7 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(06)   checkout master
+(07)   branch Herramientas, checkout Herramientas
+(08)   touch + edit
+(09)   add + commit
