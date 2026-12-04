@@ -1,11 +1,17 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Cuesta Pedrosa, Pedro                %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)   clone + cd 
+(02)   branch DatosPersonales, checkout DatosPersonales
+(03)   edit DatosPersonales.txt
+(04)   edit bitácora.txt
+(05)   add + commit
+
 (06)   checkout master
 (07)   branch Herramientas, checkout Herramientas
 (08)   touch + edit
@@ -23,4 +29,6 @@
 (17)   checkout master
 (18)   merge Herramientas           Fusión recursiva, conflicto en bitácora.txt, se ordenan los pasos, y se hace add + commit
 
+(19)   merge DatosPersonales        Fusión recursiva, conflicto en bitácora.txt, se ordenan los pasos, y se hace add + commit
+(20)   add + commit
 
