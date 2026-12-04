@@ -1,8 +1,13 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Cuesta Pedrosa, Pedro                %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)   clone + cd 
+(02)   branch DatosPersonales, checkout DatosPersonales
+(03)   edit DatosPersonales.txt
+(04)   edit bitácora.txt
+(05)   add + commit
