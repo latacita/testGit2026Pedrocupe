@@ -32,3 +32,8 @@
 (19)   merge DatosPersonales        Fusión recursiva, conflicto en bitácora.txt, se ordenan los pasos, y se hace add + commit
 (20)   add + commit
 
+(21)   tag FusionTerminada 
+(22)   push origin master + push origin --tags      Conflicto, se hace pull se resuelve datosPersonales.txt y se vuelve a hacer el push origin master
+(23)   add + commit
+
+
